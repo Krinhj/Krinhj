@@ -35,7 +35,7 @@ I'm an **AI Engineer & Full-Stack Developer** building production-grade AI syste
 
 ## 💼 Experience
 
-**AI Engineer – Zaigo** *(October 2024 – Present)*
+**AI Engineer – Zaigo** *(October 2025 – Present)*
 Leading multiple client AI projects end-to-end — RAG platforms, intelligent data extraction systems, AI design automation tools, contract reviewers, and clinical analytics dashboards. Also contributing to developer hiring and team growth.
 
 **Backend Developer Intern – Department of Budget and Management (PH)** *(February – May 2025)*
