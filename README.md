@@ -54,6 +54,6 @@ Built REST APIs and Python automation tools, maintained SQL databases covering 4
 ---
 
 ## Connect
-- **Portfolio:** [krinhj.vercel.app](https://krinhj.vercel.app)
-- **LinkedIn:** [Ronnie Talabucon Jr.](https://www.linkedin.com/in/ronnietalabuconjr)
+- **Portfolio:** [ronnietalabuconjr.com](https://ronnietalabuconjr.com)
+- **LinkedIn:** [Ronnie Talabucon Jr.](https://www.linkedin.com/in/ronnie-talabucon-jr-30528b31b)
 - **Email:** ron.talabuconjr.dev@gmail.com
