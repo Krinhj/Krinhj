@@ -15,15 +15,6 @@ Proudly maintaining my French learning streak on Duolingo
 
 ---
 
-## Selected Work
-Client work is anonymized.
-
-- **Document intelligence** - agentic RAG over enterprise documents, with every answer opening the source at the cited page.
-- **Semantic matching and billing** - vector search with LLM query expansion for a consultant marketplace, plus prepaid credit and purchase-order billing on Stripe.
-- **Compliance as code** - SOC 2 and GovRAMP evidence generated from read-only AWS and GitHub state.
-
----
-
 ## Tech Stack
 
 <div align="center">
@@ -39,7 +30,7 @@ Also: Claude and OpenAI APIs, Vercel AI SDK, Qdrant, Pinecone, pgvector, Stripe,
 ## Experience
 
 **AI Engineer - Zaigo** *(October 2025 - Present)*
-Lead engineer on client AI products in consulting, HR tech and healthcare: RAG, semantic search, billing, cloud security and compliance. I own production releases end to end.
+Lead engineer on AI products, from design through production release.
 
 **Backend Developer Intern - Department of Budget and Management** *(February - May 2025)*
 Built REST APIs and Python automation tools, maintained SQL databases covering 42,000+ barangays, and supported the National Tax Allotment and National Wealth dashboards.
