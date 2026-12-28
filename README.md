@@ -1,6 +1,6 @@
 # Ronnie Talabucon Jr.
 
-**AI Engineer** building production AI systems: retrieval, semantic search and billing, plus the guardrails that keep AI agents safe on production code.
+**AI Engineer** building production AI systems: retrieval, semantic search and billing, plus the cloud security and compliance underneath them.
 
 ## About
 - AI Engineer at Zaigo, leading client AI products from design through production release
@@ -20,8 +20,7 @@ Client work is anonymized.
 
 - **Document intelligence** - agentic RAG over enterprise documents, with every answer opening the source at the cited page.
 - **Semantic matching and billing** - vector search with LLM query expansion for a consultant marketplace, plus prepaid credit and purchase-order billing on Stripe.
-- **Compliance as code** - auditor-ready SOC 2 and GovRAMP evidence generated from AWS and GitHub, with critical and high container vulnerabilities brought to zero.
-- **Agent guardrails** - hooks and checks that let AI coding agents work safely on production systems.
+- **Compliance as code** - SOC 2 and GovRAMP evidence generated from read-only AWS and GitHub state.
 
 ---
 
